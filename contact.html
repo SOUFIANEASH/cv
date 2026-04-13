@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact - My Personal Website</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>My Personal Website</h1>
+  </header>
+
+  <nav>
+    <a href="index.html">Home</a> <a href="cv.html">CV</a> <a href="Schedule.html">Schedule</a> Contact
+  </nav>
+
+  <main>
+    <section>
+      <h2>Contact</h2>
+
+      <table class="cv-table">
+        <tr>
+          <td class="cv-section-cell">
+            <h3>Personal Details</h3>
+            <p>Email: <a href="mailto:soufianeachouch09@gmail.com">soufianeachouch09@gmail.com</a></p>
+            <p>Web Page: <a href="#">http://soufiane.achouch.pt</a></p>
+            <p>LinkedIn: <a href="https://www.linkedin.com/in/soufiane-achouch/">soufiane-achouch</a></p>
+            <p>Instagram: <a href="https://www.instagram.com/soufiane_ach0uch/">soufiane.achouch</a></p>
+          </td>
+        </tr>
+      </table>
+
+      <table class="cv-table">
+        <tr>
+          <td class="cv-section-cell">
+            <h3>Message Form</h3>
+
+            <fieldset>
+              <legend>Send a Message</legend>
+
+              <p>
+                <label for="nome">Full Name (first and last):</label><br>
+                <input type="text" id="nome" name="nome" required>
+                <span class="required-label">* Required Field</span>
+              </p>
+
+              <p>
+                <label for="email">Email Address:</label><br>
+                <input type="email" id="email" name="email" required>
+                <span class="required-label">* Required Field</span>
+              </p>
+
+              <p>
+                <label for="tipo">Contact Type:</label><br>
+                <select id="tipo" name="tipo" required>
+                  <option value="pessoal">Personal</option>
+                  <option value="profissional">Professional</option>
+                </select>
+                <span class="required-label">* Required Field</span>
+              </p>
+
+              <p>
+                <label for="assunto">Subject:</label><br>
+                <textarea id="assunto" name="assunto" rows="6" cols="40"></textarea>
+              </p>
+
+              <p>
+                <input type="submit" value="Send Message">
+                <input type="reset" value="Clear Fields">
+              </p>
+            </fieldset>
+
+          </td>
+        </tr>
+      </table>
+    </section>
+  </main>
+
+  <footer>
+    <p></p>
+    </footer>
+
+</body>
+</html>
